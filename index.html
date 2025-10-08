@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Samartha Solkadhi - Authentic Traditional Indian Beverages</title>
+    <meta name="description" content="Premium Solkadhi, Kokum Sarbat & Aam Panha - Experience authentic traditional Indian beverages crafted since 2016 with natural ingredients.">
+    
+    <!-- CDN Libraries -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://page.gensparksite.com/v1/base64_upload/75ff7936633c977851b76d85f46c326d">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md shadow-lg z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20"> <!-- increased height from h-16 to h-20 -->
+                <!-- Logo -->
+                <a href="#home" class="flex items-center space-x-2 cursor-pointer">
+                    <img src="assets/soalkadhi-logo.png" alt="Shree Samartha Logo" class="h-14 w-14">
+                    <span class="text-2xl font-bold text-pink-600 font-dancing">Shree Samartha Solkadhi</span>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="nav-link text-gray-700 hover:text-pink-600 transition-colors">About</a>
+                    <a href="#products" class="nav-link text-gray-700 hover:text-pink-600 transition-colors">Products</a>
+                    <a href="#why-choose" class="nav-link text-gray-700 hover:text-pink-600 transition-colors">Why Choose Us</a>
+                    <a href="#faq" class="nav-link text-gray-700 hover:text-pink-600 transition-colors">FAQ</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-pink-600 transition-colors">Contact</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <button class="md:hidden" id="mobile-menu-btn">
+                    <i class="fas fa-bars text-gray-700 text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div class="hidden md:hidden" id="mobile-menu">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+                    <a href="#home" class="block px-3 py-2 text-gray-700 hover:text-pink-600">Home</a>
+                    <a href="#about" class="block px-3 py-2 text-gray-700 hover:text-pink-600">About</a>
+                    <a href="#products" class="block px-3 py-2 text-gray-700 hover:text-pink-600">Products</a>
+                    <a href="#why-choose" class="block px-3 py-2 text-gray-700 hover:text-pink-600">Why Choose Us</a>
+                    <a href="#faq" class="block px-3 py-2 text-gray-700 hover:text-pink-600">FAQ</a>
+                    <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-pink-600">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-pink-50 to-orange-50 pt-16 overflow-hidden">
+        <!-- Background Video -->
+        <video class="absolute inset-0 bg-white/20 w-full h-full object-cover z-10" src="assets/soalkadhi-video2.mp4" autoplay loop muted playsinline></video>
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/40 z-10"></div>
+        <div class="container mx-auto px-4 relative z-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left md:col-span-2 flex flex-col items-center md:items-start">
+                    <!-- Blur only, no white background -->
+                    <div class="backdrop-blur-lg rounded-3xl p-8 shadow-lg inline-block -ml-[100px]">
+                        <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                            <span class="text-pink-600 font-dancing">Shree Samartha</span><br>
+                            <span class="text-gray-100">Authentic Solkadhi</span>
+                        </h1>
+                        <p class="text-xl text-gray-200 mb-8 leading-relaxed">
+                            Experience the rich taste of traditional Indian beverages crafted <br> with natural ingredients since 2016. <br>
+                            Premium Solkadhi, Kokum Sarbat, and Aam Panha that celebrate <br>India's heritage.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                            <a href="#products" class="btn-primary inline-flex items-center justify-center px-8 py-3 bg-pink-600 text-white rounded-full hover:bg-pink-700 transition-colors font-semibold">
+                                <i class="fas fa-leaf mr-2"></i>
+                                Explore Products
+                            </a>
+                            <a href="#contact" class="btn-secondary inline-flex items-center justify-center px-8 py-3 border-2 border-pink-600 text-pink-600 rounded-full hover:bg-pink-600 hover:text-white transition-colors font-semibold">
+                                <i class="fas fa-phone mr-2"></i>
+                                Contact Us
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">About Us</h2>
+                <div class="w-24 h-1 bg-pink-600 mx-auto mb-8"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <img src="https://page.gensparksite.com/v1/base64_upload/1a33d01592908ad6c748ac025201780c" 
+                         alt="Fresh coconut and traditional ingredients" 
+                         class="w-full rounded-2xl shadow-xl">
+                </div>
+                <div>
+                    <!-- <h3 class="text-2xl font-semibold text-gray-800 mb-6">Our Story</h3> -->
+                    <p class="text-gray-700 mb-6 leading-relaxed text-2xl">
+                        Established in 2016, <span class="font-semibold text-pink-700">Shree Samartha Beverages</span> is dedicated to crafting authentic, traditional Indian beverages with a modern touch of quality and purity. Since our inception on January 1st, 2016, we have specialized in manufacturing premium solkadhi, refreshing kokum sarbat, and flavorful aam panha, delivering the true taste of Indian heritage to our valued customers.
+                      </p>
+                      
+                      <p class="text-gray-700 mb-6 leading-relaxed text-2xl">
+                        At Shree Samartha Beverages, we combine time-honored recipes with stringent quality standards to ensure every bottle reflects the richness of natural ingredients and traditional goodness. Our commitment to excellence and sustainability drives us to source the finest raw materials and implement best manufacturing practices.
+                      </p>
+                      
+                      <p class="text-gray-700 leading-relaxed text-2xl">
+                        We take pride in bringing you beverages that not only refresh and rejuvenate but also celebrate the vibrant culture and flavors of India. Join us on this flavourful journey and experience the essence of tradition in every sip.
+                      </p>
+                      
+                </div>
+            </div>
+            
+            <!-- Vision & Mission -->
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-gradient-to-br from-pink-50 to-orange-50 p-8 rounded-2xl">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-eye text-3xl text-pink-600 mr-4"></i>
+                        <h3 class="text-2xl font-semibold text-gray-800">Our Vision</h3>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed text-2xl">
+                        To be a leading name in the Indian beverage industry by consistently delivering pure, authentic, and healthful traditional drinks that connect people to their cultural roots and promote well-being.
+                    </p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-green-50 to-teal-50 p-8 rounded-2xl">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-bullseye text-3xl text-green-600 mr-4"></i>
+                        <h3 class="text-2xl font-semibold text-gray-800">Our Mission</h3>
+                    </div>
+                    <ul class="text-gray-700 space-y-2 text-2xl">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                            <span>Craft high-quality beverages using natural ingredients and traditional recipes</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                            <span>Uphold strict quality and safety standards in our manufacturing process</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                            <span>Innovate while preserving authentic flavors of India's rich beverage heritage</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                            <span>Foster sustainability and ethical sourcing in all areas of our business</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                            <span>Delight customers with beverages that nourish both body and soul</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Premium Products</h2>
+                <div class="w-24 h-1 bg-pink-600 mx-auto mb-8"></div>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto text-2xl">
+                    Discover our authentic range of traditional Indian beverages, crafted with the finest natural ingredients and time-honored recipes.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Solkadhi -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://page.gensparksite.com/v1/base64_upload/bae8c9fa1a8ebd18c82d972d5166d318" 
+                         alt="Premium Solkadhi" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Solkadhi</h3>
+                        <p class="text-gray-700 mb-4 leading-relaxed text-2xl">
+                            A refreshing and cooling traditional Konkani beverage made from kokum fruit and coconut milk. Known for its digestive and detoxifying properties with perfect balance of tangy, mildly spicy, and creamy flavors.
+                        </p>
+                        <div class="mb-4">
+                            <h4 class="font-semibold text-gray-800 mb-2">Health Benefits:</h4>
+                            <ul class="text-sm text-gray-700 space-y-1 text-2xl">
+                                <li class="flex items-center text text-2xl">
+                                    <i class="fas fa-leaf text-green-600 mr-2 text-3xl"></i>
+                                    Supports digestion and gut health
+                                </li>
+                                <li class="flex items-center text-2xl">
+                                    <i class="fas fa-leaf text-green-600 mr-2 text-3xl"></i>
+                                    Acts as a natural detoxifier
+                                </li>
+                                <li class="flex items-center text-2xl">
+                                    <i class="fas fa-leaf text-green-600 mr-2 text-3xl"></i>
+                                    Helps reduce acidity and bloating
+                                </li>
+                                <li class="flex items-center text-2xl">
+                                    <i class="fas fa-leaf text-green-600 mr-2 text-3xl"></i>
+                                    Provides cooling effect to the body
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Kokam Sarbat -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://page.gensparksite.com/v1/base64_upload/e37de4355646944f56b6b52303f51cbe" 
+                         alt="Kokam Sarbat" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Kokam Sarbat</h3>
+                        <p class="text-gray-700 mb-4 leading-relaxed text-2xl">
+                            A flavorful and tangy summer drink made from kokum fruit extract, known for its natural cooling effect and rich antioxidant content. Perfect blend of sweet and sour notes for refreshing body and mind.
+                        </p>
+                        <div class="mb-4">
+                            <h4 class="font-semibold text-gray-800 mb-2">Health Benefits:</h4>
+                            <ul class="text-sm text-gray-700 space-y-1 text-2xl">
+                                <li class="flex items-center text-2xl">
+                                    <i class="fas fa-leaf text-green-600 mr-2 text-3xl"></i>
+                                    Rich source of antioxidants and Vitamin C
+                                </li>
+                                <li class="flex items-center text-2xl">
+                                    <i class="fas fa-leaf text-green-600 mr-2 text-3xl"></i>
+                                    Aids in digestion and inflammation reduction
+                                </li>
+                                <li class="flex items-center text-2xl">
+                                    <i class="fas fa-leaf text-green-600 mr-2 text-3xl"></i>
+                                    Natural coolant to prevent heat stress
+                                </li>
+                                <li class="flex items-center text-2xl">
+                                    <i class="fas fa-leaf text-green-600 mr-2 text-3xl"></i>
+                                    Helps maintain hydration
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Aam Panha -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://page.gensparksite.com/v1/base64_upload/913659b2b919f6ec67aa0e6cf08a9a6e" 
+                         alt="Aam Panha" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Aam Panha</h3>
+                        <p class="text-gray-700 mb-4 leading-relaxed text-2xl">
+                            A traditional Indian summer cooler prepared using raw mango pulp blended with spices, jaggery, and cooling herbs. Revered for its ability to beat the heat and boost immunity with deliciously refreshing experience.
+                        </p>
+                        <div class="mb-4">
+                            <h4 class="font-semibold text-gray-800 mb-2">Health Benefits:</h4>
+                            <ul class="text-sm text-gray-700 space-y-1 text-2xl">
+                                <li class="flex items-center text-2xl">
+                                    <i class="fas fa-leaf text-green-600 mr-2 text-3xl"></i>
+                                    Boosts immunity and digestion
+                                </li>
+                                <li class="flex items-center text-2xl">
+                                    <i class="fas fa-leaf text-green-600 mr-2 text-3xl"></i>
+                                    Helps combat heat-related fatigue
+                                </li>
+                                <li class="flex items-center text-2xl">
+                                    <i class="fas fa-leaf text-green-600 mr-2 text-3xl"></i>
+                                    Rich in essential vitamins and minerals
+                                </li>
+                                <li class="flex items-center text-2xl">
+                                    <i class="fas fa-leaf text-green-600 mr-2 text-3xl"></i>
+                                    Provides electrolyte balance and hydration
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Legal Disclaimer -->
+            <div class="mt-12 p-6 bg-yellow-50 border border-yellow-200 rounded-xl">
+                <p class="text-gray-800 text-center text-2xl leading-relaxed">
+                  <strong>Legal Disclaimer:</strong> The health benefits mentioned are based on traditional uses and general nutritional information. These statements have not been evaluated by the Food Safety and Standards Authority of India (FSSAI) or any other regulatory body. This product is not intended to diagnose, treat, cure, or prevent any disease. Consumers should consult a healthcare professional before using these products if they have any underlying health conditions or concerns.
+                </p>
+              </div>
+              
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Why Choose Our Solkadhi?</h2>
+                <div class="w-24 h-1 bg-pink-600 mx-auto mb-8"></div>
+                            <p class="text-xl text-gray-700 max-w-3xl mx-auto text-2xl">
+                    Our solkadhi stands out in the market due to its exceptional quality and carefully refined formulation designed to meet customer expectations.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-12">
+                <div>
+                    <img src="https://page.gensparksite.com/v1/base64_upload/aafe09a8f42289ab587964b929ff701c" 
+                         alt="Premium quality ingredients" 
+                         class="w-full rounded-2xl shadow-xl">
+                </div>
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-pink-100 p-3 rounded-full">
+                            <i class="fas fa-tint text-2xl text-pink-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Thickest and Richest Texture</h3>
+                            <p class="text-gray-700 text-2xl">
+                                Our solkadhi is crafted to have the thickest and creamiest consistency, providing a rich mouthfeel that makes every serving satisfying and indulgent. This texture distinguishes our product from others that often have a watery or thin consistency.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-green-100 p-3 rounded-full">
+                            <i class="fas fa-shield-alt text-2xl text-green-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Stable and Fresh Without Curdling</h3>
+                            <p class="text-gray-700 text-2xl">
+                                Thanks to our advanced manufacturing process and quality control, our solkadhi does not curdle, even when stored in a refrigerator between 2°C to 5°C. This stability ensures the beverage stays fresh and visually appealing throughout its shelf life.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-blue-100 p-3 rounded-full">
+                            <i class="fas fa-leaf text-2xl text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">No Unpleasant Odors During Storage</h3>
+                            <p class="text-gray-700 text-2xl">
+                                One of the common complaints customers have with solkadhi is the development of off-smells after packing. Our solkadhi retains its natural, pleasant aroma even after several days post-packaging, giving a consistently fresh experience.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-orange-100 p-3 rounded-full">
+                            <i class="fas fa-eye text-2xl text-orange-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Complete Transparency of Ingredients</h3>
+                            <p class="text-gray-700 text-2xl">
+                                We believe in full transparency and customer trust. We clearly highlight all ingredients used in our solkadhi on the packaging and marketing materials, unlike many competitors who do not disclose their full ingredient list. This practice helps customers make informed choices and builds confidence in our product quality.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Frequently Asked Questions</h2>
+                <div class="w-24 h-1 bg-pink-600 mx-auto mb-8"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="space-y-4">
+                    <div class="faq-item bg-white rounded-xl shadow-md">
+                        <button class="faq-question w-full text-left p-6 flex items-center justify-between">
+                            <span class="text-lg font-semibold text-gray-800">What are the main ingredients used in your beverages?</span>
+                            <i class="fas fa-chevron-down text-pink-600 transform transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer hidden p-6 pt-0">
+                            <p class="text-gray-700">We use natural ingredients such as kokum fruit, coconut milk, raw mango, jaggery, and traditional spices to prepare authentic and healthy beverages.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item bg-white rounded-xl shadow-md">
+                        <button class="faq-question w-full text-left p-6 flex items-center justify-between">
+                            <span class="text-lg font-semibold text-gray-800">Do your products contain preservatives or artificial colors?</span>
+                            <i class="fas fa-chevron-down text-pink-600 transform transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer hidden p-6 pt-0">
+                            <p class="text-gray-700 ">Our beverages contain safe preservatives and colors that are fully compliant with FSSAI regulations to ensure product quality and shelf life without compromising safety.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item bg-white rounded-xl shadow-md">
+                        <button class="faq-question w-full text-left p-6 flex items-center justify-between">
+                            <span class="text-lg font-semibold text-gray-800">How should I store the beverages?</span>
+                            <i class="fas fa-chevron-down text-pink-600 transform transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer hidden p-6 pt-0">
+                            <p class="text-gray-700 ">For best quality and freshness, please store our beverages in a refrigerator at temperatures between 2°C to 5°C. Refrigeration after opening is recommended to maintain flavor and safety.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item bg-white rounded-xl shadow-md">
+                        <button class="faq-question w-full text-left p-6 flex items-center justify-between">
+                            <span class="text-lg font-semibold text-gray-800">What is the shelf life of your products?</span>
+                            <i class="fas fa-chevron-down text-pink-600 transform transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer hidden p-6 pt-0">
+                            <p class="text-gray-700 ">Solkadhi and Kokam Sarbat have a shelf life of up to one month when properly refrigerated between 2°C to 5°C. Shelf life for other products like Aam Panha may vary.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item bg-white rounded-xl shadow-md">
+                        <button class="faq-question w-full text-left p-6 flex items-center justify-between">
+                            <span class="text-lg font-semibold text-gray-800">Can I buy your products online?</span>
+                            <i class="fas fa-chevron-down text-pink-600 transform transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer hidden p-6 pt-0">
+                            <p class="text-gray-700 ">Yes, our products are available for purchase through our official website and authorized online retailers.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item bg-white rounded-xl shadow-md">
+                        <button class="faq-question w-full text-left p-6 flex items-center justify-between">
+                            <span class="text-lg font-semibold text-gray-800">Do you offer bulk or wholesale orders?</span>
+                            <i class="fas fa-chevron-down text-pink-600 transform transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer hidden p-6 pt-0">
+                            <p class="text-gray-700">Yes, we provide bulk and wholesale options for businesses and distributors. Please contact us directly for pricing and order details.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Contact Us</h2>
+                <div class="w-24 h-1 bg-pink-600 mx-auto mb-8"></div>
+                    <p class="text-xl text-gray-700 max-w-3xl mx-auto text-2xl">
+                    We would love to hear from you! Whether you have questions, feedback, or business inquiries, feel free to reach out to Shree Samartha Beverages.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://page.gensparksite.com/v1/base64_upload/ef2c454e810eebed7bf86c27792f2bf5" 
+                         alt="Contact us" 
+                         class="w-full rounded-2xl shadow-xl">
+                </div>
+                <div class="space-y-8">
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-pink-100 p-4 rounded-full">
+                            <i class="fas fa-phone text-2xl text-pink-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Phone</h3>
+                            <p class="text-gray-600">+91 99607 30111</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-green-100 p-4 rounded-full">
+                            <i class="fas fa-envelope text-2xl text-green-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Email</h3>
+                            <p class="text-gray-600">ssbeverages5@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-blue-100 p-4 rounded-full">
+                            <i class="fas fa-clock text-2xl text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Response Time</h3>
+                            <p class="text-gray-600">We aim to respond promptly to all inquiries</p>
+                        </div>
+                    </div>
+                    
+                    <div class="pt-6">
+                        <p class="text-gray-600 leading-relaxed text-2xl">
+                            You can also connect with us through our website or social media channels. Our team is dedicated to providing you with prompt and helpful responses. Thank you for choosing Shree Samartha Beverages!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <img src="https://page.gensparksite.com/v1/base64_upload/75ff7936633c977851b76d85f46c326d" alt="Shree Samartha Logo" class="h-10 w-10">
+                        <span class="text-xl font-bold font-dancing text-pink-400">Shree Samartha</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Crafting authentic traditional Indian beverages since 2016 with natural ingredients and time-honored recipes.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Products</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#products" class="hover:text-pink-400 transition-colors">Solkadhi</a></li>
+                        <li><a href="#products" class="hover:text-pink-400 transition-colors">Kokam Sarbat</a></li>
+                        <li><a href="#products" class="hover:text-pink-400 transition-colors">Aam Panha</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#about" class="hover:text-pink-400 transition-colors">About Us</a></li>
+                        <li><a href="#why-choose" class="hover:text-pink-400 transition-colors">Why Choose Us</a></li>
+                        <li><a href="#faq" class="hover:text-pink-400 transition-colors">FAQ</a></li>
+                        <li><a href="#contact" class="hover:text-pink-400 transition-colors">Contact</a></li>
+                        <li><a href="terms.html" class="hover:text-pink-400 transition-colors">Terms & Conditions</a></li>
+                        <li><a href="privacyandDisclimer.html" class="hover:text-pink-400 transition-colors">Privacy Policy & Legal Disclaimer</a></li>
+					</ul>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact Info</h3>
+                    <div class="space-y-2 text-gray-400">
+                        <p class="flex items-center">
+                            <i class="fas fa-phone mr-2"></i>
+                            +91 99607 30111
+                        </p>
+                        <p class="flex items-center">
+                            <i class="fas fa-envelope mr-2"></i>
+                            ssbeverages5@gmail.com
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm">
+                        © 2024 Shree Samartha Beverages. All rights reserved.
+                    </p>
+                    <div class="flex space-x-4 mt-4 md:mt-0">
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="fixed bottom-6 right-6 bg-pink-600 text-white p-3 rounded-full shadow-lg hover:bg-pink-700 transition-colors transform scale-0 z-50">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
